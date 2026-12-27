@@ -1,0 +1,8 @@
+.footer {
+  margin-top: auto;
+  padding-top: 1rem;
+  min-height: 5rem;
+  border-top: 1px solid var(--cor-texto-secundario);
+  color: var(--cor-texto-secundario);
+  font-size: .9rem;
+}

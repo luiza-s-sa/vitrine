@@ -1,0 +1,65 @@
+:root {
+  --pontilhado-cor: rgba(26,26,26,0.2);
+  --pontilhado-size: 1px;
+  --pontilhado-gap: 1rem;
+  --pontilhado: radial-gradient(var(--pontilhado-cor) var(--pontilhado-size), transparent var(--pontilhado-size));
+  --background: #FAFAF8;
+  --cor-texto-principal: #1A1A1A;
+  --cor-texto-secundario: #4A4741;
+  --cor-destaque: #C8102E;
+  --fonte-titulo: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --fonte-texto: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background-color: var(--background);
+  background-image: var(--pontilhado);
+  background-size: var(--pontilhado-gap) var(--pontilhado-gap);
+  font-family: var(--fonte-texto);
+  color: var(--cor-texto-principal);
+}
+a {
+  text-decoration: none;
+  color: inherit;
+}
+button {
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+}
+button,
+input {
+  font-family: inherit;
+}
+button:focus-visible,
+a:focus-visible {
+  outline: 2px solid var(--cor-destaque);
+}
+
+.container {
+  max-width: 83rem;
+  margin-inline: auto;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  padding-inline: 1.5rem;
+}
+
+
+.titulo {
+  font-family: var(--fonte-titulo);
+  font-size: 4.5rem;
+  font-weight: 500;
+  margin-bottom: 1rem;
+}
+.descricao {
+  color: var(--cor-texto-secundario);
+}
+.secao {
+  margin-top: 2rem;
+  max-width: 35rem;
+}
