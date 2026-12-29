@@ -44,7 +44,7 @@ export const UserStorage = ({ children }) => {
           const obrasValue = resultados
             .filter((obra) => obra.status === 'fulfilled')
             .map((obra) => obra.value)
-            .filter((obra) => obra.primaryImage);
+            .filter((obra) => obra.primaryImageSmall);
           if (obrasValue.length === 0)
             throw new Error('Nenhuma obra carregada');
           setObras(obrasValue);

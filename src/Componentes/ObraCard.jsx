@@ -10,12 +10,14 @@ const ObraCard = ({ id, imagem, titulo }) => {
   return (
     <li>
       <Link to={`/obra/${id}`} className={styles.card}>
-        <img
-          src={imagem}
-          alt={titulo}
-          className={styles.img}
-          onLoad={handleLoad}
-        />
+        <div className={styles.containerImg}>
+          <img
+            src={imagem}
+            alt={titulo}
+            className={styles.img}
+            onLoad={handleLoad}
+          />
+        </div>
       </Link>
     </li>
   );

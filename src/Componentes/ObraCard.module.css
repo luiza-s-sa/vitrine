@@ -3,9 +3,17 @@
   flex-direction: column;
 }
 
+.containerImg {
+  aspect-ratio: 4 / 5;
+  display: flex;
+  background-color:#EBEBEB;
+  overflow: hidden;
+  border-radius: 5px;
+}
+
 .img {
-  height: 20rem;
-  width: auto;
-  max-width: 100%;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
   opacity: 0;
 }
