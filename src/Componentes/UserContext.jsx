@@ -48,12 +48,13 @@ export const UserStorage = ({ children }) => {
           if (obrasValue.length === 0)
             throw new Error('Nenhuma obra carregada');
           setObras(obrasValue);
-          console.log(obrasValue);
         } else {
           setObras([]);
         }
       } catch (err) {
-        setError('Não foi possível carregar as obras');
+        setError(
+          'Não foi possível carregar as obras. Tente novamente mais tarde.',
+        );
         console.error(err);
       } finally {
         setCarregando(false);

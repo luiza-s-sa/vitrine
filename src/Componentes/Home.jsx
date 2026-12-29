@@ -2,13 +2,17 @@ import React from 'react';
 import styles from './Home.module.css';
 import ObraCard from './ObraCard';
 import { UserContext } from './UserContext';
+import Carregando from './Interface/Carregando';
 
 const Home = () => {
   const { obras, carregando, error, pages } = React.useContext(UserContext);
 
-  if (carregando) return <div>Carregando...</div>;
-  if (error) return <div>{error}</div>;
-  if (obras.length === 0) return <div>Obras não encontradas</div>;
+  console.log(obras);
+
+  if (carregando) return <Carregando />;
+  if (error) return <div className="naoEncontrado">{error}</div>;
+  if (obras.length === 0)
+    return <div className="naoEncontrado">Obras não encontradas.</div>;
   return (
     <section>
       <div className="secao">
@@ -18,9 +22,15 @@ const Home = () => {
           pressa, sem rumo: é só deixar o olho ir.
         </p>
       </div>
-      <ul className={styles.obras}>
+      <ul className={styles.gridObras}>
         {obras.map((obra) => (
-          <ObraCard key={obra.objectID} obra={obra.objectID} />
+          <ObraCard
+            key={obra.objectID}
+            id={obra.objectID}
+            imagem={obra.primaryImageSmall}
+            titulo={obra.title}
+            {...obras}
+          />
         ))}
       </ul>
     </section>

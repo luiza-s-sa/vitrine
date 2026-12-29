@@ -1,0 +1,11 @@
+.card {
+  display: flex;
+  flex-direction: column;
+}
+
+.img {
+  height: 20rem;
+  width: auto;
+  max-width: 100%;
+  opacity: 0;
+}

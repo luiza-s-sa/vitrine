@@ -22,15 +22,22 @@ body {
   font-family: var(--fonte-texto);
   color: var(--cor-texto-principal);
 }
+
 a {
   text-decoration: none;
   color: inherit;
 }
+
+li {
+  list-style: none;
+}
+
 button {
   background-color: transparent;
   border: none;
   cursor: pointer;
 }
+
 button,
 input {
   font-family: inherit;
@@ -62,4 +69,10 @@ a:focus-visible {
 .secao {
   margin-top: 2rem;
   max-width: 35rem;
+}
+
+.naoEncontrado {
+  color: var(--cor-destaque);
+  margin-top: 2rem;
+  font-size: 1.2rem;
 }
