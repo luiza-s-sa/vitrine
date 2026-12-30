@@ -1,6 +1,21 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 3rem;
+}
+
 .gridObras {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(300px, 5fr));
   gap: 1rem;
-  margin-block: 5rem;
+  margin-block: 3rem;
+}
+
+.btnCarregar {
+  border: 1px solid var(--cor-texto-principal);
+  padding: .75rem 1rem;
+  border-radius: 3rem;
+  font-size: .9rem;
+  font-weight: 500;
+  margin-inline: auto;
 }

@@ -14,7 +14,7 @@ const Home = () => {
   if (obras.length === 0)
     return <div className="naoEncontrado">Obras não encontradas.</div>;
   return (
-    <section>
+    <section className={styles.container}>
       <div className="secao">
         <h1 className="titulo">Passeie pelo acervo</h1>
         <p className="descricao">
@@ -33,6 +33,7 @@ const Home = () => {
           />
         ))}
       </ul>
+      <button className={styles.btnCarregar}>Carregar mais obras</button>
     </section>
   );
 };
